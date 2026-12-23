@@ -60,7 +60,7 @@
     "recharts": "^2.15.4",
     "sonner": "^2.0.7",
     "tailwind-merge": "^3.4.0",
-    "three": "^0.182.0",
+    "three": "^0.187.0",
     "vaul": "^1.1.2",
     "zod": "^4.3.5"
   },
@@ -76,7 +76,7 @@
     "autoprefixer": "^10.4.23",
     "eslint": "^9.39.1",
     "eslint-plugin-react-hooks": "^7.0.1",
-    "eslint-plugin-react-refresh": "^0.4.24",
+    "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^16.5.0",
     "jsdom": "^31.3.0",
     "kimi-plugin-inspect-react": "^1.0.3",
