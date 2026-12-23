@@ -29,7 +29,7 @@ jobs:
       - run: yarn build
       - name: Auditoria de dependencias
         run: yarn audit --level high --groups dependencies
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: dist
           path: dist/
