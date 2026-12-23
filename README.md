@@ -1,5 +1,10 @@
 # UrbakBlade
 
+[![CI](https://github.com/KikeGonRam/landing/actions/workflows/ci.yml/badge.svg)](https://github.com/KikeGonRam/landing/actions/workflows/ci.yml)
+
+![Portada del sitio](docs/capturas/inicio.png)
+![Sección de servicios](docs/capturas/servicios.png)
+
 Sitio one-page para barbería: hero a pantalla completa, animaciones con GSAP (ScrollTrigger), tema claro/oscuro, partículas en canvas, cursor personalizado en escritorio y contenido editable desde `src/config.ts`.
 
 ## Requisitos
@@ -9,19 +14,19 @@ Sitio one-page para barbería: hero a pantalla completa, animaciones con GSAP (S
 ## Desarrollo
 
 ```bash
-npm install
-npm run dev
+yarn install
+yarn dev
 ```
 
 ## Scripts
 
 | Comando | Descripción |
 |--------|-------------|
-| `npm run dev` | Servidor de desarrollo (Vite) |
-| `npm run build` | Typecheck + build de producción |
-| `npm run preview` | Vista previa del `dist/` |
-| `npm run lint` | ESLint |
-| `npm run test` | Vitest (tests unitarios) |
+| `yarn dev` | Servidor de desarrollo (Vite) |
+| `yarn build` | Typecheck + build de producción |
+| `yarn preview` | Vista previa del `dist/` |
+| `yarn lint` | ESLint |
+| `yarn test` | Vitest (tests unitarios) |
 
 ## Variables de entorno
 
@@ -58,3 +63,7 @@ El workflow `.github/workflows/ci.yml` ejecuta `lint`, `test` y `build` en push/
 ## Enlaces sociales
 
 Las URLs de Instagram, Facebook y TikTok están en `footerConfig.navLinks2` dentro de `config.ts`. Sustituye los paths `/urbakblade` y `@urbakblade` por los reales de tu negocio cuando los tengas.
+
+## Calidad
+
+La CI (`.github/workflows/ci.yml`) instala con `yarn install --frozen-lockfile --ignore-scripts`, ejecuta lint, pruebas y build, y audita las dependencias de producción. Dependabot propone actualizaciones semanales.
